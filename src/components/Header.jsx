@@ -25,7 +25,9 @@ function Header() {
       </div>
 
       <nav>
-        <ul>
+        <ul
+          className={`${styles.navLinks} ${menuMobile ? styles.navOpen : ""}`}
+        >
           <li>
             <Link to="/">Home</Link>
           </li>
